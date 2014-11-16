@@ -11,8 +11,8 @@ Affects Enemy Aggressiveness?
 # Souls
 ## Pale Souls
 ## Lucid Souls
-## Luminous Souls
 
 # Trophies
 ## Boss Miniatures
 ## Paintings
+## Books
