@@ -53,3 +53,8 @@ On the Throne is the withered, mummified corpse of The Master. This corpse is cr
 
 ### Bedroom
 The Master's Bedroom is a lavishly decorated bedroom. There isn't much to the area, other than the large mirror that takes up most of one wall. The player can see the bedroom reflected in the mirror, but not Eric. The reflected Bedroom also has some differences from the real room, which should prompt the player to examine it. The Player can use the Gauntlet to move into the mirror world.
+
+# Mirror World
+Mirror World is a reversed version of the Estate that is accessed through mirrors once the player has the Gauntlet. The Estate in Mirror World is different from the normal one, and not all areas are accessible. Mirror World contains stronger versions of all enemies, including bosses. These upgraded enemies will take much more skill, combined with careful weapon usage, to defeat.
+
+The Mirror Throne room is where the player will finally fight The True Master. Surrounding the room are portraits which depict all 6 of the major bosses. These bosses have to be defeated in the Mirror World before The True Master will show himself. When The True Master is killed, the player will have reached the true ending.
