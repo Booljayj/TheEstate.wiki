@@ -22,6 +22,17 @@ The resistances an enemy has can change depending on what state the enemy is in.
 ## Resources
 Combat involves managing three resources: Health, Stamina, and Mana. The player starts the game with 20 points of each, and can increase them to 40 by collecting Essence Crystals. Stamina and Mana will regenerate at a base rate of 1 point per second, while Health will regenerate at a rate of 1 point per 5 seconds. Resources can be regained by touching Essences that are dropped by enemies.
 
-Health is the main resource. If the player runs out of health, they will die, and will have to start again from a checkpoint. Attacks against the player are categorized by how much damage they deal. Light attacks will deal 1-5 points of damage, while heavy attacks will deal 6-10 points.
+When the player dodges, their resources regeneration is suspended. In general, it will be suspended until 1 second after the last dodge (after the dodge is complete, not after it starts). This means that if the player must not constantly dodge if they want to be able to consistently attack the enemy.
+
+- Health
+ - Drained when attacked by enemies.
+ - Affected by Sanguine Essence
+ - Player will die and return to the last checkpoint if it reaches 0.
+- Stamina
+ - Drained when using the Sword, Mace, or Shield
+ - Affected by Choleric Essence
+- Mana
+ - Drained when using Gems
+ - Affected by Phlegmatic Essence
 
 # Exploration
