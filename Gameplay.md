@@ -1,7 +1,5 @@
-# Controls
-
 # Movement
 
-# Barriers
+# Combat
 
-# Adaptability
+# Exploration
