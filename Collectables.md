@@ -6,7 +6,7 @@ Affects Stamina
 ## Phlegmatic Essence
 Affects Mana
 ## Melancholic Essence
-Affects Enemy Aggressiveness?
+A rare drop which will increase resource regeneration by 1 point per second for 10 seconds.
 
 # Souls
 ## Pale Souls
