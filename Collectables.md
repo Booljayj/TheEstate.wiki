@@ -5,10 +5,13 @@ Melancholic Essence is different from the others. Rather than corresponding to a
 
 - Sanguine Essence
  - free essence appears as a translucent magenta ball that hovers above the ground.
+ - crystal essence appears as a twisted red orb with streaks of black, as though it was spun at high speeds.
 - Choleric Essence
  - free essence appears as a translucent yellow ball that hovers above the ground.
+ - crystal essence appears as a spiky yellow and orange ball with tips of the spikes turned upward, much like a frozen flame.
 - Phlegmatic Essence
  - free essence appears as a translucent cyan ball that hovers above the ground.
+ - crystal essence appears as a bulbous blue and white shape, like a group of bubbles stuck together.
 - Melancholic Essence
  - free essence appears as a translucent black ball that hovers above the ground.
 
