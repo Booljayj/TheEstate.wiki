@@ -15,6 +15,8 @@ Melancholic Essence is different from the others. Rather than corresponding to a
 - Melancholic Essence
  - free essence appears as a translucent black ball that hovers above the ground.
 
+The rate at which essences will drop is inversely proportional to the amount of that resource that the character currently has. The maximum drop rate is %20, and the minimum is 1%. Melancholic essence has a constant drop rate of 5%. All free essences are thus very rare, and only serve to mix up combat by giving the character a slight boost. They are not the primary way to restore resources (regeneration is).
+
 # Souls
 ## Pale Souls
 ## Lucid Souls
