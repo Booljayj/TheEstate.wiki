@@ -16,6 +16,8 @@
  - Massive stone blocks smash down from the ceiling to the floor periodically. If caught underneath, causes instant death. Blocks movement through hallways if turned off.
 - Pits
  - Upper levels are filled with pits that lead all the way down to the base. If you fall into one of these, you’re going to have a bad time. Some are filled with water and spikes.
+- Darkness
+ - Many areas of the crypts are very dark, where the character cannot see far in front of themselves. Combined with the shallow water and pits, this becomes a very dangerous obstacle.
 
 ## Barriers
 - Trap Gears
@@ -28,6 +30,8 @@
  - When broken with the mace, the pillars can cause a section of the ceiling to fall down. Many pillars may need to be broken before the ceiling falls. Can create a path up - if the fallen ceiling leads up to another floor - or a path down - if the piece of ceiling smashes through the floor below.
 - Shallow Water
  - Shallow water can be iced to run over the top. Can be used to leap or climb, or cross large watery gaps.
+- Torches
+ - Torches can be lit with the fire gem to light up dark areas. Some torches are connected, so lighting one will cause a chain reaction which lights them all. Some enemies will flee from the light. Once lit, torches stay lit forever.
 
 ## Enemies
 
