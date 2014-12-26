@@ -3,3 +3,6 @@
 - [[Locations]]
 - [[Bosses]]
 - [[Enemies]]
+- [[Collectibles]]
+- [[Weapons]]
+- [[Equipment]]
