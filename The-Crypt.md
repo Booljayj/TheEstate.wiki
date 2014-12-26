@@ -1,4 +1,4 @@
-# The Crypts
+# The Crypt
 
 ## Map
 
@@ -6,7 +6,7 @@
 - Graveyard
 - Cathedral
 - Embalming Room
-- Saint's Crypt
+- Catacombs
 - Bone Pit
 
 ## Obstacles
