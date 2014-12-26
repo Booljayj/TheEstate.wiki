@@ -1,7 +1,3 @@
-# The Crypt
-
-## Map
-
 ## Areas
 - Graveyard
 - Cathedral
