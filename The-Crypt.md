@@ -2,6 +2,13 @@
 
 ## Map
 
+## Areas
+- Graveyard
+- Cathedral
+- Embalming Room
+- Saint's Crypt
+- Bone Pit
+
 ## Obstacles
 - Shallow Water
  - Impedes movement speed. Run is replaced with a walk, and sprinting results in run. Not possible to climb or leap, vaulting is still possible.
