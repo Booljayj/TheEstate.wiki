@@ -1,0 +1,1 @@
+Eric is a bounty hunter. For most of his life, he has traveled between remote towns, taking payment for any work they have. Bounties provide the greatest challenge, and he often seeks them out. He has great survival training, and lives off the land for the most part. Any money he makes typically goes towards maintaining his equipment, or for a few nights at a cheap tavern.
