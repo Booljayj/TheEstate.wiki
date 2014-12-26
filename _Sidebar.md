@@ -1,2 +1,5 @@
-- [Home]
-- [Locations]
+- [[Home]]
+- [[Characters]]
+- [[Locations]]
+- [[Bosses]]
+- [[Enemies]]
