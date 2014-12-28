@@ -34,3 +34,6 @@
  - [[Left Glove]]
  - [[Right Glove]]
 - [[Collectibles]]
+ - [[Essences]]
+ - [[Souls]]
+ - [[Trophies]]
