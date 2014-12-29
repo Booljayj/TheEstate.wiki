@@ -1,9 +1,14 @@
 ## Areas
 - Graveyard
+ - The graveyard is a dense collection of gravestones and small tombs. It is built around a hill, on many discrete levels. Stairways and fences connect and separate different areas in the graveyard.
 - Cathedral
+ - At the very top of the hill, at the center of the graveyard, is a cathedral. It is a small building, one large room. It is in good repair, with a somber atmosphere. A hidden mechanism opens a doorway to the embalming room.
 - Embalming Room
+ - A large room underneath the cathedral. It serves as the gateway between the cathedral and the catacombs. It is filled pillars with arches between them, and about .5m of water covers the floor. The patterned floor is visible under the water, worn away at some areas. There are several small rooms which surround the main chamber, containing bodies at various stages of preparation.
 - Catacombs
+ - A series of branching tunnels that form a rough triple helix, leading down deep underneath the graveyard. It is filled with traps of various sorts, and only a few enemy encounters. The floor and walls are worn stone, with spaces for coffins inset into the walls.
 - Bone Pit
+ - Deep under the catacombs is a large cavern filled with bones. They form a rough floor which the character can walk around in, with low mounds to navigate. It is impossibly deep, and bones all the way down. The only way into the pit is to fall through a hole, and there is only one way out (through a trapped-filled passageway).
 
 ## Obstacles
 - Shallow Water
