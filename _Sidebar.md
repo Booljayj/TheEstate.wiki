@@ -34,7 +34,7 @@
  - [[Boots]]
  - [[Left Glove]]
  - [[Right Glove]]
-- [[Collectibles]]
+- [[Collectables]]
  - [[Essences]]
  - [[Souls]]
  - [[Trophies]]
