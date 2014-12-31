@@ -1,4 +1,5 @@
 - [[Home]]
+- [[Story]]
 - [[Characters]]
  - [[Eric Middleton]]
  - [[The Master]]
