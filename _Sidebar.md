@@ -17,7 +17,7 @@
  - [[Guardian]]
  - [[Elite Guardian]]
  - [[Bindwood Cluster]]
- - [[Glass Viper]]
+ - [[Glass Boa]]
  - [[Necromancer]]
  - [[Automaton]]
  - [[Mini Bosses]]
