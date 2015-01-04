@@ -1,6 +1,6 @@
 - [[Home]]
 - [[Story]]
-- [[Characters]]
+- Characters
  - [[Eric Middleton]]
  - [[The Master]]
  - [[Children]]
@@ -33,7 +33,7 @@
  - [[Burrowers]]
  - [[Golems]]
  - [[Skeletons]]
-- [[Weapons]]
+- Weapons
  - [[Ancient Sword]]
  - [[Runed Mace]]
  - [[Sacred Shield]]
