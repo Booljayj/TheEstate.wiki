@@ -13,6 +13,7 @@
  - [[The Underground]]
  - [[The Sewers]]
  - [[The Master's Chambers]]
+ - [[Mirror World]]
 - [[Bosses]]
  - [[Guardian]]
  - [[xxxx]] (Mace)
