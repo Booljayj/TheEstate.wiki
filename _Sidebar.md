@@ -45,6 +45,7 @@
  - [[Blazing Gemstone]]
  - [[Frigid Emblem]]
  - [[Charged Implement]]
+ - [[Combinations]]
 - [[Equipment]]
  - [[Stoic Barbute]]
  - [[Radiant Cuirass]]
