@@ -1,0 +1,1 @@
+Yields the shield to the player during the fight. Use it to finally defeat him.
