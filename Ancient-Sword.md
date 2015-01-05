@@ -6,7 +6,7 @@
 - Light Hold
  - A spinning slash that hits all around the player.
 - Heavy Hold
- - xxx
+ - A lunging stab that teleports the player through any enemies
 
 ## Upgrades
 - Speed
