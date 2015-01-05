@@ -1,5 +1,3 @@
-Eric is a bounty hunter. For most of his life, he has traveled between remote towns, taking payment for any work they have. Bounties provide the greatest challenge, and he often seeks them out. He has great survival training, and lives off the land for the most part. Any money he makes typically goes towards maintaining his equipment, or for a few nights at a cheap tavern.
-
 ## Early Life
 Eric is the son of an English man, Jack Middleton, and a West African woman, Ngozi Chahine. Jack came from a fairly wealthy family, and spent many years traveling to unique locations to hunt dangerous animals. It was on one of these hunts that he met and fell in love with Ngozi, who was his guide. Ngozi had also grown up learning how to hunt large animals, and loved being in the remote wilderness. They lived for a few years in Africa, then decided as a couple to continue traveling around the world to find interesting game.
 
