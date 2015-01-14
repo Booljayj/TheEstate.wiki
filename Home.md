@@ -10,5 +10,5 @@ Players will fight using 6 very different weapons, obtained by defeating huge an
 
 ## Main Features
 - A deeply strategic fast-paced combat system
-- A richly realized world with many different areas to visit
-- Enemies that change their behavior depending on how they are attacked
+- A richly detailed world with many different areas to visit
+- Enemies that adapt and change depending on how they are attacked
