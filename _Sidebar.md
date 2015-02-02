@@ -17,7 +17,7 @@
  - [[Mirror World]]
 - [[Bosses]]
  - [[Guardian]]
- - [[xxxx]] (Mace)
+ - [[Chimera]]
  - [[Necromancer]]
  - [[Glass Boa]]
  - [[Bindwood Cluster]]
