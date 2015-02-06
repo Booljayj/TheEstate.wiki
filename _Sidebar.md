@@ -43,7 +43,7 @@
  - [[Runed Mace]]
  - [[Sacred Shield]]
  - [[Blazing Gemstone]]
- - [[Frigid Emblem]]
+ - [[Frigid Totem]]
  - [[Charged Implement]]
  - [[Combinations]]
 - [[Equipment]]
