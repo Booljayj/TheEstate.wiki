@@ -1,0 +1,1 @@
+A silver metal rod with copper-colored toruses on each side made from wound copper wire. Sparks periodically form on the inside of each torus.
