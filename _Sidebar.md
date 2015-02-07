@@ -42,6 +42,7 @@
  - [[Barbed Greaves]]
  - [[Robust Bracer]]
  - [[Ornate Gauntlet]]
+ - [[Sentimental Pendant]]
  - [[Combinations]]
 - [[Enemies]]
  - [[Servants]]
