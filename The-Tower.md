@@ -1,4 +1,8 @@
 ## Areas
+### Laboratory
+### Binding Circle
+### Kennel
+### Breeding Pits
 
 ## Obstacles
 
