@@ -1,7 +1,7 @@
 | Area Name | Bosses | Items |
 |:----------|:-------|:-------|
 | [[The Manor]] | [[Guardian]]<br/>[[Waltzing Lovers]] | [[Ancient Sword]]<br/>[[Robust Bracer]] |
-| [[The Tower]] | [[Chimera|| | [[Runed Mace]] |
+| [[The Tower]] | [[Chimera]] | [[Runed Mace]] |
 | [[The Crypts]] | [[Necromancer]]<br/>[[Grotesque]] | [[Sacred Shield]]<br/>[[Stoic Barbute]] |
 | [[The Underground]] | [[Glass Boa]] | [[Blazing Gemstone]] |
 | [[The Gardens]] | [[Bindwood Cluster]] | [[Frigid Totem]] |
