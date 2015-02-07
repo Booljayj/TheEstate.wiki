@@ -1,3 +1,7 @@
+| Bosses | Enemies | Equipment |
+|:-------|:--------|:----------|
+| [[Elite Guardian]] | xxx | [[Ornate Guantlet]] |
+
 ## Areas
 The Master's Chambers are located above the manor, in midair. Sections of the chambers phase into existence as the player draws near, and they are invisible and intangible otherwise. Some sections will appear to "build" themselves, or shift once they are visible into a different configuration. Everything is made of an obsidian-black stone, with veins of bright glowing blue. The blue veins are sometimes arranged to form runes, and are sometimes random.
 
