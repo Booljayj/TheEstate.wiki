@@ -1,6 +1,6 @@
 | Area Name | Bosses | Weapon | Equipment |
 |:----------|:-------|:-------|:----------|
-| The Manor | Guardian, Waltzing Lovers | Ancient Sword | Robust Bracer |
+| The Manor | Guardian\nWaltzing Lovers | Ancient Sword | Robust Bracer |
 
 # The Estate
 
