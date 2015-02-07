@@ -1,3 +1,7 @@
+| Area Name | Bosses | Weapon | Equipment |
+|:----------|:-------|:-------|:----------|
+| The Manor | Guardian, Waltzing Lovers | Ancient Sword | Robust Bracer |
+
 # The Estate
 
 The estate is a large, walled-in complex deep in the middle of a forest. It consists of several buildings and geographical features, including a manor, an observatory, a greenhouse, a hedge maze, and many others.
