@@ -1,0 +1,1 @@
+A fist-sized cut gemstone, bright red in color. When held, it glows with a dull red aura.
