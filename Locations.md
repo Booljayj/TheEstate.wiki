@@ -6,9 +6,10 @@
 | [[The Underground]] | [[Glass Boa]] | *[[Blazing Gemstone]]* |
 | [[The Gardens]] | [[Bindwood Cluster]] | *[[Frigid Totem]]* |
 | [[The Observatory]] | [[Automaton]] | *[[Charged Implement]]* |
+|---|---|---|
 | [[The Master's Chambers]] | [[Elite Guardian]] | [[Ornate Gauntlet]] |
 | [[The Sewers]] | [[Rainbow Hydra]] | [[Radiant Cuirass]] |
-| [[The Meadow]] | [[xxx]] | [[Barbed Greaves]] |
+| [[The Meadow]] | [[Ivory Reindeer]] | [[Barbed Greaves]] |
 
 # The Estate
 
