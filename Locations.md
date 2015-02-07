@@ -1,6 +1,14 @@
 | Area Name | Bosses | Weapon | Equipment |
 |:----------|:-------|:-------|:----------|
 | [[The Manor]] | [[Guardian]]<br/>[[Waltzing Lovers]] | [[Ancient Sword]] | [[Robust Bracer]] |
+| [[The Tower]] | [[Chimera|| | [[Runed Mace]] | None |
+| [[The Crypts]] | [[Necromancer]]<br/>[[Grotesque]] | [[Sacred Shield]] | [[Stoic Barbute]] |
+| [[The Underground]] | [[Glass Boa]] | [[Blazing Gemstone]] | None |
+| [[The Gardens]] | [[Bindwood Cluster]] | [[Frigid Totem]] | None |
+| [[The Observatory]] | [[Automaton]] | [[Charged Implement]] | None |
+| [[The Master's Chambers]] | [[Elite Guardian]] | None | [[Ornate Gauntlet]] |
+| [[The Sewers]] | [[Rainbow Hydra]] | None | [[Radiant Cuirass]] |
+| [[The Meadow]] | None | None | None |
 
 # The Estate
 
