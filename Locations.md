@@ -8,7 +8,7 @@
 | [[The Observatory]] | [[Automaton]] | *[[Charged Implement]]* |
 | [[The Master's Chambers]] | [[Elite Guardian]] | [[Ornate Gauntlet]] |
 | [[The Sewers]] | [[Rainbow Hydra]] | [[Radiant Cuirass]] |
-| [[The Meadow]] | [[xxx]] | [[Spiked Greaves]] |
+| [[The Meadow]] | [[xxx]] | [[Barbed Greaves]] |
 
 # The Estate
 
