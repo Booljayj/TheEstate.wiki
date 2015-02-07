@@ -1,11 +1,11 @@
 | Area Name | Bosses | Items |
 |:----------|:-------|:------|
-| [[The Manor]] | [[Guardian]]<br/>[[Waltzing Lovers]] | *[[Ancient Sword]]*<br/>[[Robust Bracer]] |
-| [[The Tower]] | [[Chimera]] | *[[Runed Mace]]* |
-| [[The Crypt]] | [[Necromancer]]<br/>[[Grotesque]] | *[[Sacred Shield]]*<br/>[[Stoic Barbute]] |
-| [[The Underground]] | [[Glass Boa]] | *[[Blazing Gemstone]]* |
-| [[The Gardens]] | [[Bindwood Cluster]]<br/>[[xxx]] | *[[Frigid Totem]]*<br/>[[xxx]] |
-| [[The Observatory]] | [[Automaton]] | *[[Charged Implement]]* |
+| [[The Manor]] | [[Guardian]]<br/>[[Waltzing Lovers]] | [[Ancient Sword]]<br/>[[Robust Bracer]] |
+| [[The Tower]] | [[Chimera]] | [[Runed Mace]] |
+| [[The Crypt]] | [[Necromancer]]<br/>[[Grotesque]] | [[Sacred Shield]]<br/>[[Stoic Barbute]] |
+| [[The Underground]] | [[Glass Boa]] | [[Blazing Gemstone]] |
+| [[The Gardens]] | [[Bindwood Cluster]]<br/>[[xxx]] | [[Frigid Totem]]<br/>[[xxx]] |
+| [[The Observatory]] | [[Automaton]] | [[Charged Implement]] |
 | [[The Master's Chambers]] | [[Elite Guardian]] | [[Ornate Gauntlet]] |
 | [[The Sewers]] | [[Rainbow Hydra]] | [[Radiant Cuirass]] |
 | [[The Meadow]] | [[Ivory Reindeer]] | [[Barbed Greaves]] |
