@@ -4,7 +4,6 @@ __WARNING: This wiki probably contains spoilers. It is design-centric, so it wil
 ## Overview
 _The Estate is a third-persion action-adventure game inspired by Castlevania, Metroid, and Dark Souls. The player will explore a detailed 16th century estate hidden away in a deep forest. As they explore the different areas of the estate - including a manor, an observatory, gardens, and a crypt - they will find monstrous creatures to fight. Only by defeating the most powerful of these creatures will the player be able to uncover the sinister truth about how the estate came to be._
 
-## Detailed Explanation
 The player is a 16th century bounty hunter searching a forest to find several children that have gone missing recently. While searching, they find The Estate, a walled-in meadow which contains a manor, gardens, an observatory, a pond, a crypt, and many other features. All of these are lavishly decorated and maintained. The only inhabitants of The Estate are monstrous creatures, including living statues, decaying bodies, carnivorous plants, and murderous automatons.
 
 As the player progresses through The Estate, they will defeat difficult bosses. These bosses drop equipment, including various weapons. The equipment will open up new paths for the player to explore and new ways to fight. It is up to the player to choose which areas to explore and which enemies to fight, but some paths will be impossible or very difficult without the correct equipment.
