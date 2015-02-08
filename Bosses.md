@@ -8,6 +8,7 @@
 | [[Automaton]] (F) | [[Charged Implement]] | [[The Observatory]] |
 | [[Grotesque]] (F) | [[Stoic Barbute]] | [[The Crypts]] |
 | [[Rainbow Hydra]] (n/a) | [[Radiant Cuirass]] | [[The Sewers]] |
+| [[xxx]] (M/F) | [[xxx]] | [[xxx]] |
 | [[Ivory Reindeer]] (M) | [[Spiked Greaves]] | [[The Meadow]] |
 | [[Waltzing Lovers]] (M/F) | [[Robust Bracer]] | [[The Manor]] |
 | [[Elite Guardian]] (F) | [[Ornate Gauntlet]] | [[The Master's Chambers]] |
