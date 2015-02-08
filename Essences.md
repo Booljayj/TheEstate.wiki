@@ -1,4 +1,4 @@
-Essences come in two forms: free and crystal. Free essences are dropped by killed enemies, while crystal essences are collected from specific locations. Touching a free essence will restore 5 points of the corresponding resource, and collecting crystal essence will permanently increase that resource by 5 points.
+Essences come in two forms: free and crystal. Free essences are dropped by killed enemies, while crystal essences are collected from specific locations. Touching a free essence will restore 10 points of the corresponding resource, and collecting crystal essence will permanently increase that resource by 5 points.
 
 Melancholic Essence is different from the others. Rather than corresponding to a specific resource, it increases the regeneration rate for all resources by 1 point per second. This effect lasts for 10 seconds. It is never found in crystal form.
 
