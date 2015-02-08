@@ -7,7 +7,7 @@
 | [[Frigid Totem]] | [[Bindwood Cluster]] | [[The Gardens]] |
 | [[Charged Implement]] | [[Automaton]] | [[The Observatory]] |
 | [[Stoic Barbute]] | [[Grotesque]] | [[The Crypt]] |
-| [[Radiant Cuirass]] | [[Rainbow Hydra]] | [[The Sewer]] |
+| [[Radiant Cuirass]] | [[Rainbow Hydra]] | [[The Sewers]] |
 | [[xxx]] | [[xxx]] | [[The Gardens]] |
 | [[Barbed Greaves]] | [[Ivory Reindeer]] | [[The Meadow]] |
 | [[Robust Bracer]] | [[Waltzing Lovers]] | [[The Manor]] |
