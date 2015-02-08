@@ -6,9 +6,9 @@
 | [[The Underground]] | [[Glass Boa]] | [[Blazing Gemstone]] |
 | [[The Gardens]] | [[Bindwood Cluster]]<br/>[[xxx]] | [[Frigid Totem]]<br/>[[xxx]] |
 | [[The Observatory]] | [[Automaton]] | [[Charged Implement]] |
-| [[The Master's Chambers]] | [[Elite Guardian]]<br/>[[Mirror Wraith]] | [[Ornate Gauntlet]]<br/>[[Sentimental Pendant]] |
 | [[The Sewers]] | [[Rainbow Hydra]] | [[Radiant Cuirass]] |
 | [[The Meadow]] | [[Ivory Reindeer]] | [[Barbed Greaves]] |
+| [[The Master's Chambers]] | [[Elite Guardian]]<br/>[[Mirror Wraith]] | [[Ornate Gauntlet]]<br/>[[Sentimental Pendant]] |
 
 # The Estate
 
