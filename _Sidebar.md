@@ -57,3 +57,12 @@
  - [[Essences]]
  - [[Souls]]
  - [[Trophies]]
+- Collectables
+ - [[Sanguine Essence]]
+ - [[Choleric Essence]]
+ - [[Phlegmatic Essence]]
+ - [[Melancholic Essence]]
+ - [[Pale Souls]]
+ - [[Lucid Souls]]
+ - [[Journal Pages]]
+ - [[Trophies]]
