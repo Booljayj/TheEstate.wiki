@@ -21,35 +21,6 @@ The Manor is the main building in The Estate, and the first one the player will 
 
 The architecture of the Manor is reminiscent of many influences, including Elizabethan buildings, Greek buildings, and Buckingham Palace. The building has two stories above ground and a basement, with many rooms inside. There are two wings to the building, one to the North and the other to the South, and the West has a large entrance hall to welcome anyone who enters. In general, the North wing is dedicated to living space, while the South wing is dedicated to work space.
 
-### Entrance Hall
-### Dining Hall
-### Grand Ballroom
-### Library
-## The Tower
-### Laboratory
-### Binding Circle
-### Kennel
-### Breeding Pits
-## The Gardens
-### Labyrinth
-### Greenhouse
-### Arboretum
-## The Observatory
-### Telescope
-### Planetarium
-### Stellar Abyss
-## The Crypt
-### Cemetery
-### Catacombs
-## The Underground
-### Rubbish Pit
-### Crystal Caverns
-### Deep Dark
-### Magma Chamber
-## The Sewers
-### Reservoir
-### Canals
-
 ## The Master's Chambers
 The Master's Chambers is an area accessed by breaking a special seal inside The Manor. Breaking this seal requires all 6 weapons. Once open, the Master's Chambers is revealed to be sitting directly on top of the manor, but not visible from the outside. It is shaped like a large tower, which extends far above any other structure in The Estate.
 
