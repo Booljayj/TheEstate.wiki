@@ -10,17 +10,17 @@ The seal is a large golden circle, divided into six distinct segments. Each segm
 The spiral stair is actually a set of platforms, with stairways and bridges connecting them. They form a rough helix which winds its way around the manor and up into the sky. The entire Estate is visible from here.
 
 ### Throne Room
-A circular room, completely enclosed with the obsidian stone. Around the circumference are a few dozen mirrors, of all shapes and sizes. At the center is the throne, a massive chair of obsidian set with many times of gems. Hanging from the ceiling is a blue crystal chandelier. The floor of the throne room is part of the spiral stair. When the player steps onto the floor, the walls and ceiling start to form around them, completely enclosing it and leaving no exit. This will then trigger the fight with the [[Elite Guardian]]. After the battle, one of two things will happen. If the player smashes all the mirrors before defeating the Guardian, a path will open to the Study, but not back to the Spiral Stair. If the player does not smash all the mirrors, a path will open back to the Stair, and the entire Estate will start to crumble. The player will have a time limit to make it back to the entrance before the whole thing collapses into the ground.
+A circular room, completely enclosed with the obsidian stone. Around the circumference are a few dozen mirrors, of all shapes and sizes. At the center is the throne, a massive chair of obsidian set with many types of gems. Hanging from the ceiling is a blue crystal chandelier. The floor of the throne room is part of the spiral stair. When the player steps onto the floor, the walls and ceiling start to form around them, completely enclosing it and leaving no exit. This will then trigger the fight with the [[Elite Guardian]]. After the battle, one of two things will happen. If the player smashes all the mirrors before defeating the Guardian, a path will open to the Study, but not back to the Spiral Stair. If the player does not smash all the mirrors, a path will open back to the Stair, and the entire Estate will start to crumble. The player will have a time limit to make it back to the entrance before the whole thing collapses into the ground.
 
 ### Private Study
-A small study, with a bookcase, a fireplace, and a desk. On the desk is a withered corpse, presumably The Master. The Master is wearing the [[Gauntlet]], which can be taken.
+A small study, with a bookcase, a fireplace, and a desk. On the desk is a withered corpse, presumably The Master. The Master is wearing the [[Ornate Gauntlet]], which can be taken.
 
 ### Bedroom
 Not much here, except for a large mirror that hangs on one wall. If the player uses the Gauntlet on the mirror, they will step into [[Mirror World]].
 
 ## Obstacles
 ### Heights
-Some parts of the chambers, specifically the spiral stair, are made of platforms suspended in midair. If the player falls off these platforms, they will fall to their death.
+Some parts of the chambers, specifically the spiral stair, are made of platforms suspended in midair. If the player steps off these platforms, they will fall and die.
 
 ## Barriers
 ### The Seal
