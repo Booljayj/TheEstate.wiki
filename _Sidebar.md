@@ -2,7 +2,7 @@
 - [[Story]]
 - [[Gameplay]]
  - [[Combat]]
- - [[Soul Shadow]]
+ - [[Death]]
  - [[Basins]]
  - [[Upgrades]]
 - [[Characters]]
