@@ -2,6 +2,7 @@
 - [[Story]]
 - [[Gameplay]]
  - [[Combat]]
+ - [[Death]]
  - [[Basins]]
  - [[Upgrades]]
 - [[Characters]]
