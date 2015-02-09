@@ -1,0 +1,1 @@
+Basins are raised bowls filled with water. They can be found all throughout The Estate, in every area. Players can rest at basins, which allows them to upgrade their weapons. Resting at a basin also sets it as their respawn point if they die.
