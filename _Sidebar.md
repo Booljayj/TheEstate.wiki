@@ -2,6 +2,8 @@
 - [[Story]]
 - [[Gameplay]]
  - [[Combat]]
+ - [[Resources]]
+ - [[Damage]]
  - [[Death]]
  - [[Basins]]
  - [[Upgrades]]
