@@ -1,6 +1,32 @@
 # Controls
 The Estate is a game which is best played with a controller. The controls in The Estate are very similar to those in Dark Souls. Character movement is controlled by the left stick, and camera orientation is controlled by the right stick. The shoulder buttons control attacking with the right and left hand weapons.
 
+- Left Stick
+ - (Move) Character Movement
+ - (Click) Camera Reset
+- Right Stick
+ - (Move) Camera Movement
+ - (Click) Lock-On
+- L1
+ - (Press) Left Light Attack
+ - (Hold) Left Light Special
+- L2
+ - (Press) Left Heavy Attack
+ - (Hold) Left Heavy Special
+- R1
+ - (Press) Right Light Attack
+ - (Hold) Right Light Special
+- R2
+ - (Press) Right Heavy Attack
+ - (Hold) Right Heavy Special
+- A
+ - Interact/Open
+- B
+ - (Press) Dodge
+ - (Hold) Sprint/Jump/Climb
+- Y
+ - (Hold) Weapon Selection
+
 Assuming an Xbox 360 controller, the A button will be for environment interactions (opening a door, pulling a lever, examining an object), and the B button will cause the character to dodge. The X button, when held, will pull up the weapon selection screen, at which point the shoulder buttons and left stick will be used to choose a new weapon. The Y button is currently not used.
 
 Clicking down on the left stick will reset the camera to be behind Eric, while clicking on the right stick will lock on to an enemy. When locked on, the right stick is used to move between targets. Eric will always face the target he is locked on to, except when sprinting.
