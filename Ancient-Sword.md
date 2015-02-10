@@ -1,3 +1,4 @@
+![Ancient Sword](https://dl.dropboxusercontent.com/u/13293504/Ancient%20Sword%201.jpg)
 ## Attacks
 - Light
  - A horizontal slash in front of the player.
