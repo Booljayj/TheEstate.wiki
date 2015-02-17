@@ -4,7 +4,7 @@ The events of The Estate all take place during the transition between the late m
 Some of the architecture within The Estate does take inspiration from the Elizabethan period, which happens a few centuries later, as well as touches from more modern architecture. This can be explained as a combination of The Master's ability to foresee future events and his eccentric and unconventional style.
 
 ## The Game
-The player takes control of Eric Middleton, a bounty hunter and survivalist, as he explores the estate. He was looking into the disappearance of several children from towns that border the forest, and became accidentally trapped within the estate.
+The player takes control of Eric Middleton, a bounty hunter and survivalist, as he explores the estate. He was looking into the disappearance of several children from towns that border the forest when he became trapped within the estate. Now, in order to complete his mission and escape alive, he must fight his way through the estate and confront The Master.
 
 While exploring, the player will encounter and fight a menagerie of creatures constructed by The Master, as well as find powerful weapons and armor. The player must defeat the strongest of these creatures, the bosses, in order to confront The Master.
 
