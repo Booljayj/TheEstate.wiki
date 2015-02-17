@@ -38,4 +38,19 @@ Roan had spent an entire century delving into the deepest recesses of this thing
 
 The first step involved creating the workers that would build for him. With his knowledge, this was a simple task, and he quickly had a force of hundreds of beings of all shapes and sizes. This workforce could do anything from lifting heavy stone blocks and carving tunnels, to engraving detailed murals and statues.
 
-In his century of exploring the forest, Roan was familiar with every tree and meadow. He chose a location that was so deep within the woods that it was completely untouched by humans.
+In his century of exploring the forest, Roan was familiar with every rock and blade of grass. He chose a location that was so deep within the woods that it was completely untouched by humans, an idyllic meadow with a small pond near the center, and struck the earth.
+
+The Estate took 20 years to complete, even with his small army of workers. The Master wanted perfection, and often went through several iterations of buildings and landscape before settling on the right combination. He built a large manor to house himself and display his trophies and books, a garden to grow food and cultivate rare plants, an observatory to chart and catalog the heavens and the earth, a tower to serve as his central laboratory, an underground system of caves to mine for precious materials, a sewage system to maintain the beauty of the place, and a crypt to honor workers and failed experiments that didn't make it. It was a paradise of his own making.
+
+Once The Estate was finished, The Master finally felt comfortable enough to settle in and work in solitude. He stopped kidnapping people from the forest, and surrounded the finished estate with a barrier that would keep him hidden from the rest of the world. For nearly 30 years, The Estate was silent.
+
+## A Wraith Emerges
+The master made a mistake. He had spent years modifying himself, adding a little power at a time, trying to make sure there were no adverse effects. What he failed to realize was that after such a long time of heavy modification, his own soul was starting to reject the changes. In desperation he tried to stabilize himself, but eventually was torn into two parts. One contained his original soul as it was before any changes had been made. The other was composed of every change he had made over the years, all the souls and essences he had added to his own.
+
+The original part of himself quickly withered, all his accumulated years finally asserting themselves after his immortality was removed. Much of his intelligence was torn from him, and he was unable to understand what had happened as he quietly and peacefully slipped into darkness.
+
+The other part was not so quiet. This wraith was unstable, but strong enough to create its own form. It was infused with The Master's single-minded obsession with his work, but lacked the control and sense that The Master's original soul had provided. This creature started to create wildly powerful new creatures, and experimented with power The Master had only fantasized about. However, the wraith lacked The Master's creativity. It was limited to copying The Master's previous creations into a stronger form, and created a duplicate of The Estate to place them in. This was known as the [[Mirror World]], and the wraith was the [[Mirror Wraith]].
+
+To fuel these most powerful creations, the wraith started to use the most malleable and powerful souls it could find: those within human children. It started to kidnap children from the nearby villages in order to make these more powerful creatures.
+
+These kidnappings did not go unnoticed by the people in the villages, and they sent for anyone that could find the missing children. Several people came, strode into the woods, and were never seen again. After a few months, a man named [[Eric Middleton]] heard what had happened, and decided he wanted to help.
