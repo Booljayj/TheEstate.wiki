@@ -28,9 +28,6 @@ The Estate is a game which is best played with a controller. The controls in The
  - (Hold) Weapon Selection
 
 # Combat
-## Attacks
-### Combos
-### Specials
 ## Damage Types
 There are 6 different types of damage in The Estate, which relate to the 6 different weapons the player can use. When attacking with any weapon, it inflicts the respective damage type to any enemy it hits.
 
