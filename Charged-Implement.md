@@ -1,1 +1,1 @@
-A silver metal rod with copper-colored toruses on each side made from wound copper wire. Sparks periodically form on the inside of each torus.
+A silver metal rod with copper-colored toruses on each side made from wound copper wire. Sparks periodically form on the inside of each torus. It produces electricity (called lightning in the game), which can shock and confuse enemies.
