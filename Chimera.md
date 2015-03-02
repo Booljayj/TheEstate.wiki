@@ -1,5 +1,7 @@
 Yields the Runed Mace when defeated.
 
+A creature with the body shape and stance of a gorilla, but which looks like a chaotic combination of several different creatures.
+
 The Chimera is created by the player in [[The Tower]]. There are three vats of glowing liquid that are combined into a central vessel, inside of which the chimera forms. It's body is highly fluid, mutating in response to the player's attacks. For instance, growing fireproof plating, or thicker skin, or electrodes on its back that can redirect lightning.
 
 ## Notes
