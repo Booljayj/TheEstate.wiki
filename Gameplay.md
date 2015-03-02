@@ -26,3 +26,8 @@ The Estate is a game which is best played with a controller. The controls in The
  - (Hold) Sprint/Jump/Climb
 - Y
  - (Hold) Weapon Selection
+
+# Exploration
+## Barriers
+## Obstacles
+## Enemies
