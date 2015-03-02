@@ -1,1 +1,1 @@
-Mini bosses are either unique enemies that are placed in key locations on the map, or enhanced versions of normal enemies that can appear after certain events.
+Mini bosses are either unique enemies that are placed in key locations on the map, or enhanced versions of normal enemies that can appear after certain events. They can block entrance to certain areas, but don't drop equipment or give death messages when defeated.
