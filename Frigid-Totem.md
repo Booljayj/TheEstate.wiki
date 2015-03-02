@@ -1,1 +1,1 @@
-A wooden stick wrapped with leather strips and decorated with shells and feathers. When held, it releases a small cloud of snowflakes.
+A wooden stick wrapped with leather strips and decorated with shells and feathers. When held, it releases a small cloud of snowflakes. It can produce areas of intense cold, which can freeze and slow enemies.
