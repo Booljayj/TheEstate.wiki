@@ -6,7 +6,7 @@ A kite shield covered with elaborate celtic symbols that are vaguely religious (
 - Heavy
  - Creates a brief swirling vortex around the player, reflecting projectiles and disrupting force fields
 - Light Hold
- - xxx (not sure this makes sense for the shield)
+ - xxx (not sure this makes sense for the shield, possibly a sustain effect when the shield is held for a while, like increased regen)
 - Heavy Hold
  - xxx
 
