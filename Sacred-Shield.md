@@ -8,6 +8,6 @@ A kite shield covered with elaborate celtic symbols that are vaguely religious (
 - Light Hold
  - xxx (not sure this makes sense for the shield, possibly a sustain effect when the shield is held for a while, like increased regen)
 - Heavy Hold
- - xxx
+ - Draws enemies towards the player
 
 ## Upgrades
