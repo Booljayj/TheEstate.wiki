@@ -1,1 +1,1 @@
-A fist-sized cut gemstone, bright red in color. When held, it glows with a dull red aura.
+A fist-sized cut gemstone, bright red in color. When held, it glows with a dull red aura. It is used to produce fire in many different forms, which is directed towards the enemy. The wielder seems to be immune to the produced fire (not all fire, though).
