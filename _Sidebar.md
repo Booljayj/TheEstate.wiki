@@ -7,7 +7,7 @@
  - [[Basins]]
  - [[Upgrades]]
  - [[Multiplayer]]
- - [[New Game +]]
+ - [[New Game Plus]]
 - [[Characters]]
  - [[Eric Middleton]]
  - [[The Master]]
