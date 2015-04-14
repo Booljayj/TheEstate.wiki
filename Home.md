@@ -10,6 +10,8 @@ As the player progresses through The Estate, they will defeat difficult bosses. 
 
 The player can equip two weapons, one in each hand, which can be changed at will. Each weapon has light and strong attacks which can be chained together, and both held weapons can be used at the same time for powerful combination attacks. Enemies have different resistances to each weapon. A weapon which is ineffective against one enemy may be very effective against another. The enemies are strong and smart, more than capable of defeating the player. The player will need to adapt to their opponents if they want to survive.
 
+The tone of the game is very dark and dismal, although the architecture is often resplendent. The creatures that the player fights are forced to do so, and there is no happy ending to the story. Every new area holds new threats, and the player is never sure what horrors they will encounter around the next corner.
+
 ## Main Features
 - A deeply strategic fast-paced combat system
 - A richly detailed world with many different areas to visit
