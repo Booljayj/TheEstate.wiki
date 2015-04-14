@@ -6,6 +6,8 @@
  - [[Death]]
  - [[Basins]]
  - [[Upgrades]]
+ - [[Multiplayer]]
+ - [[New Game +]]
 - [[Characters]]
  - [[Eric Middleton]]
  - [[The Master]]
