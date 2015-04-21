@@ -7,3 +7,4 @@ When at the last bit of her health, the Automaton will switch to a unique mode t
 ## Notes
 - Many of the windups for her attacks will be indicated with color-changing lights on her body.
 - The term "automaton" has been around since at least 1200CE, so it would not be out of place to find it in the medieval era.
+- The Master calls her "Selene"
