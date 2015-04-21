@@ -6,3 +6,4 @@ After an initial attack pattern, the Necromancer will go down pretty easily. Whe
 
 ## Notes
 - This is technically two fights. A first one where she has the shield, and another after she loses it.
+- The Master calls her "Persephone"
