@@ -38,3 +38,5 @@ The guardian's death message appears as an old man with a grizzled white beard. 
 # Notes
 - Inspired by The Pursuer from Dark Souls 2
 - Wields the Ancient Sword, which is dropped point-first into the ground after phase 2.
+- The younger brother of the [[Elite Guardian]]
+- The Master calls him "Antaeus"
