@@ -7,3 +7,4 @@ The Chimera is created by the player in [[The Tower]]. There are three vats of g
 ## Notes
 - The only boss which is actually created by the player in order to fight
 - This boss will be much easier to fight if the player has more weapons, as they can switch as soon as it reacts to their current weapon.
+- Her soul is that of a young maiden the Master fell in love with many years ago, preserved until he could completely recreate her body.
