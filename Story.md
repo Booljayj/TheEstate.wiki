@@ -1,16 +1,18 @@
 ## History
-The events of The Estate all take place during the transition between the late middle ages and the renaissance, around 1500-1600 CE, in a rural area of England. Because the location is so remote, the people are not affected by many of the political events happening during this time period. Hidden deep inside a forest is a well-kept estate, which was created by a powerful figure known only as "The Master".
+The events of The Estate all take place during the transition between the late middle ages and the renaissance, around 1500-1700 CE, in a rural area of England. Because the location is so remote, the people are not affected by many of the political events happening during this time period. Hidden deep inside a forest is a well-kept estate, which was created by a powerful figure who is called "The Master".
 
-Some of the architecture within The Estate does take inspiration from the Elizabethan period, which happens a few centuries later, as well as touches from more modern architecture. This can be explained as a combination of The Master's ability to foresee future events and his eccentric and unconventional style.
+Some of the architecture within The Estate is intentionally anachronistic. This can be explained as a combination of The Master's technological prowess and his eccentric style.
 
 ## The Game
 The player takes control of Eric Middleton, a bounty hunter and survivalist, as he explores the estate. He was looking into the disappearance of several children from towns that border the forest when he became trapped within the estate. Now, in order to complete his mission and escape alive, he must fight his way through the estate and confront The Master.
 
-While exploring, the player will encounter and fight a menagerie of creatures constructed by The Master, as well as find powerful weapons and armor. The player must defeat the strongest of these creatures, the bosses, in order to confront The Master.
+While exploring, the player will fight a menagerie of creatures constructed by The Master, and will find powerful weapons and armor. The player must defeat the strongest of these creatures, the bosses, in order to confront The Master.
 
 Scattered throughout the estate are clues about what The Master did to create his estate, and what he might have done with the missing children. These include journal pages, statues, characters with short dialogues, and other details.
 
 ## Real Historical Events
+These real historical events from the surrounding period help inform the style and technology that is seen in the estate.
+
 - 1541: Amazon River found and explored by Francisco de Orellana
 - 1543: Copernicus publishes his theory that the Earth and the other planets revolve around the Sun
 - 1551: Fifth outbreak of sweating sickness in England. John Caius of Shrewsbury writes the first full contemporary account of the symptoms of the disease.
