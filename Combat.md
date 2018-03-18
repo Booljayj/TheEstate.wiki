@@ -29,7 +29,7 @@ Dodging is a key mechanic in The Estate. It is the best way to avoid being hit b
 
 A dodge consists of three sections. The first is the startup, when the player starts to move. The second is the dodge itself, during which the player is invulnerable. The third is the recovery, where the player stops and returns to a rest state. Dividing it up like this provides a cooldown period between subsequent dodges, so the player cannot abuse the invulnerability. In addition, if the player is damaged during the startup and recovery, they may take reduced damage.
 
-The [[Sacred Shield]] and [[Frozen Totem]] can also be used to avoid damage when protecting. They will reduce incoming damage down to a certain point, or mitigate it completely if the damage was already below that point. For example, if the shield reduces damage down to 4, then being attacked for 6 damage means the player will only take 4, but being attacked for 3 damage means the player will take 0.
+The [[Sacred Shield]] and [[Frigid Totem]] can also be used to avoid damage when protecting. They will reduce incoming damage down to a certain point, or mitigate it completely if the damage was already below that point. For example, if the shield reduces damage down to 4, then being attacked for 6 damage means the player will only take 4, but being attacked for 3 damage means the player will take 0.
 
 If the shield button is pressed at the right time during an enemy's attack animation, their attack will be parried. This will leave the enemy vulnerable for a few seconds and will mitigate all damage.
 
